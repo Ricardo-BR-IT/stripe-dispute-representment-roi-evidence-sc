@@ -1,0 +1,29 @@
+{
+  "slug": "stripe-dispute-representment-roi-evidence-sc",
+  "name": "Stripe Dispute Representment ROI & Evidence Scorer",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Chargeback & Fraud Ops",
+  "pitch_summary": "Quantifies the financial viability of dispute representment by calculating a Net Recovery Score (NRS) based on historical win rates and evidence quality. Automates the submission of high-probability evidence packages via the Stripe API to recover lost revenue while avoiding the labor cost of low-win-rate disputes.",
+  "price_display": "$189/mo",
+  "actions": [
+    "calculate_net_recovery_score",
+    "audit_evidence_completeness",
+    "automate_dispute_representment"
+  ],
+  "sample_payload": {
+    "dispute_id": "dp_1Pj2k3L4m5N6o7P8",
+    "dispute_amount_cents": 25000,
+    "dispute_fee_cents": 1500,
+    "evidence_deadline_timestamp": 1728950400,
+    "has_digital_signature": true,
+    "customer_lifetime_value_cents": 125000,
+    "historical_win_rate_category": 0.68
+  },
+  "scopes": [
+    "read:disputes",
+    "write:disputes",
+    "read:charges",
+    "read:payment_intents"
+  ],
+  "payment_url": "https://buy.stripe.com/00w3cx8g9aOm0hK6g39N22q"
+}
